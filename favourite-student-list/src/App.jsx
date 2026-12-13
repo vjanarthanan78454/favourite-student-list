@@ -9,7 +9,7 @@ import "./App.css";
 function App() {
   return (
     <StudentProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/favourite-student-list">
         <div className="app">
 
           <nav>
